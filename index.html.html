@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f2eb">
+<title>Vivek &amp; Neha | Wedding Gift Registry</title>
+<style>
+:root{--ink:#342d27;--muted:#796f64;--cream:#f7f2eb;--paper:#fffdf9;--gold:#a7834d;--line:#e8dfd3;--rose:#b77b78}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+.hero{min-height:360px;display:grid;place-items:center;text-align:center;padding:64px 20px;background:linear-gradient(135deg,#eee2d3,#f8f4ed 55%,#e8d8cb);border-bottom:1px solid var(--line)}
+.eyebrow{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(48px,9vw,82px);font-weight:400;line-height:1.05;margin:18px 0 12px}
+.amp{color:var(--rose);font-style:italic}.date{font-size:17px;color:var(--muted);letter-spacing:.08em}
+.wrap{max-width:1000px;margin:auto;padding:48px 20px 70px}
+.intro{text-align:center;max-width:650px;margin:0 auto 42px}.intro h2,.section-title{font-size:30px;font-weight:400;margin:0 0 10px}.intro p{color:var(--muted);margin:0}
+.section-title{text-align:center;margin:42px 0 8px}.section-note{text-align:center;color:var(--muted);margin:0 0 24px;font:14px Arial,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);padding:22px;border-radius:4px;display:flex;flex-direction:column;min-height:220px}
+.emoji{font-size:28px;margin-bottom:12px}.card h3{font-size:20px;font-weight:400;margin:0 0 6px}.card p{font:14px/1.55 Arial,sans-serif;color:var(--muted);margin:0 0 18px;flex:1}
+.tag{font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+button,.copy{border:1px solid var(--gold);background:transparent;color:var(--ink);padding:11px 14px;border-radius:2px;font:600 12px Arial,sans-serif;letter-spacing:.04em;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+button:hover,.copy:hover{background:#f2eadf}
+.cash{max-width:650px;margin:0 auto;background:var(--paper);border:1px solid var(--line);padding:30px;text-align:center}
+.cash p{color:var(--muted);font:14px/1.7 Arial,sans-serif}
+.upi{background:#f7f2eb;border:1px dashed #cdbb9f;padding:14px;margin:18px auto;max-width:420px;font:14px Arial,sans-serif;overflow-wrap:anywhere}
+footer{text-align:center;padding:26px 20px;border-top:1px solid var(--line);color:var(--muted);font:12px Arial,sans-serif;letter-spacing:.04em}
+.notice{font:12px/1.6 Arial,sans-serif;color:#897d70;margin-top:12px}
+@media(max-width:520px){.wrap{padding-top:34px}.cash{padding:22px}.hero{min-height:320px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="eyebrow">Our Wedding Gift Registry</div>
+    <h1>Vivek <span class="amp">&amp;</span> Neha</h1>
+    <div class="date">SEPTEMBER 7, 2027 · NEW DELHI</div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h2>Your love is the greatest gift</h2>
+    <p>Thank you for being part of our celebration. If you wish to bless us with a gift, we've gathered a few ideas for our new home below. Your presence and good wishes mean the most to us.</p>
+  </section>
+
+  <h2 class="section-title">Our Gift Wishlist</h2>
+  <p class="section-note">A few things that would help us begin this new chapter</p>
+  <div class="grid">
+    <article class="card"><div class="emoji">🍽️</div><span class="tag">For our home</span><h3>Dinnerware Set</h3><p>A lovely set for sharing meals with family and friends.</p><button onclick="chooseGift('Dinnerware Set')">I'd like to gift this</button></article>
+    <article class="card"><div class="emoji">☕</div><span class="tag">Everyday moments</span><h3>Coffee Maker</h3><p>For slow mornings and cups of coffee together.</p><button onclick="chooseGift('Coffee Maker')">I'd like to gift this</button></article>
+    <article class="card"><div class="emoji">🛏️</div><span class="tag">For our home</span><h3>Bedding Set</h3><p>Soft, comfortable bedding for our new home.</p><button onclick="chooseGift('Bedding Set')">I'd like to gift this</button></article>
+    <article class="card"><div class="emoji">🍳</div><span class="tag">Kitchen essentials</span><h3>Cookware Set</h3><p>Useful kitchen essentials for meals made together.</p><button onclick="chooseGift('Cookware Set')">I'd like to gift this</button></article>
+    <article class="card"><div class="emoji">🧳</div><span class="tag">New adventures</span><h3>Travel Fund</h3><p>Help us make memories on a future trip together.</p><button onclick="chooseGift('Travel Fund')">I'd like to gift this</button></article>
+    <article class="card"><div class="emoji">🏡</div><span class="tag">A new beginning</span><h3>Home Essentials</h3><p>A contribution towards the little things that make a house a home.</p><button onclick="chooseGift('Home Essentials')">I'd like to gift this</button></article>
+  </div>
+
+  <h2 class="section-title">A Cash Gift</h2>
+  <p class="section-note">If you prefer to give a contribution</p>
+  <section class="cash">
+    <div class="emoji">🤍</div>
+    <h2 style="font-weight:400;margin:0">A gift of your choice</h2>
+    <p>Your contribution will help us build our life together. We have left the payment details as a placeholder and will add our UPI information before sharing this page with guests.</p>
+    <div class="upi"><strong>UPI ID:</strong> <span id="upi">YOUR-UPI-ID-HERE</span></div>
+    <button class="copy" onclick="copyUpi()">Copy UPI placeholder</button>
+    <div class="notice">Please replace “YOUR-UPI-ID-HERE” with your actual UPI ID before publishing or sharing this registry.</div>
+  </section>
+</main>
+<footer>WITH LOVE · VIVEK &amp; NEHA · SEPTEMBER 7, 2027</footer>
+<script>
+function chooseGift(name){
+  const subject=encodeURIComponent("Wedding gift for Vivek & Neha: "+name);
+  const body=encodeURIComponent("Hello Vivek and Neha,\n\nI'd love to gift you: "+name+". Please let me know how to arrange it.\n\nBest wishes!");
+  window.location.href="mailto:?subject="+subject+"&body="+body;
+}
+function copyUpi(){
+  const value=document.getElementById("upi").textContent;
+  if(navigator.clipboard && window.isSecureContext){navigator.clipboard.writeText(value).then(()=>alert("Placeholder copied. Replace it with your real UPI ID before sharing."));}
+  else{alert("UPI placeholder: "+value);}
+}
+</script>
+</body>
+</html>
